@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .red {
+        color: red;
+      }
+      .blue {
+        color: blue;
+      }
+      body{
+        transition: all 0.5s;
+      }
+    </style>
+  </head>
+  <body>
+    <h2 class="blue">sdfsdfsdfs</h2>
+    <p id="progammer">i am progammer</p>
+    <p>i am designer</p>
+    <p class="apps">I am Mobile Apps Developer</p>
+    <p class="apps">I am Developer</p>
+    <p class="apps">I am Apps Developer</p>
+    <ul id="language">
+      <li>Javascript</li>
+      <li>Python</li>
+      <li>Kotlin</li>
+    </ul>
+    <button onclick="dayMode()">Day</button>
+    <button onclick="nightMode()">Night</button>
+    <script>
+      // var result = document.getElementById("progammer").innerHTML
+      // var result = document.getElementsByTagName("p")[1]. innerHTML
+      // var result = document.getElementsByClassName("apps")[0].innerHTML
+      // console.log(result)
+      // var item = document.getElementsByClassName("apps").length;
+      // var i;
+      // for (i = 0; i < item; i++) {
+      //   var result = document.getElementsByClassName("apps")[i].innerHTML;
+      //   console.log(result);
+      // }
+      var result = document.getElementsByTagName("p")[1].innerHTML =
+        "Hello Programmer !";
+      var result = document.getElementsByTagName("h2")[0].className = "red";
+      var result = document.getElementsByTagName("p")[2].style.color =
+        "green";
+      var result = document
+        .getElementsByTagName("p")[3]
+        .setAttribute("class", "blue");
+      var less = document.createElement("p");
+      less.innerHTML = "I am Web Developer";
+      document.body.appendChild(less);
+      less.setAttribute("class", "red");
+      var list = document.getElementById("language");
+      list.removeChild(list.childNodes[1]);
+      document.querySelector("p").style.backgroundColor = "yellow";
+      function dayMode() {
+        document.querySelector("body").style.color = "black";
+        document.querySelector("body").style.backgroundColor = "white";
+      }
+
+      function nightMode() {
+        document.querySelector("body").style.color = "white";
+        document.querySelector("body").style.backgroundColor = "black";
+      }
+    </script>
+  </body>
+</html>

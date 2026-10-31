@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body style="display: flex">
+    <div class="form">
+      <h3 class="title">
+        Coding Competition <br />
+        Enrollment 2021
+      </h3>
+      <form action="submit.html" target="blank" method="POST" autocomplete="on">
+        <label for="area">Categories :</label>
+        <select name="Option" id="area" autofocus>
+          <option value="kids">8-10 y</option>
+          <option value="teens">11-13 y</option>
+          <option value="high school">14-16 y</option>
+          <option value="adult">17-21 y</option></select
+        ><br />
+        <label for="name">Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Your Name"
+          required
+        />
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Your Email"
+          required
+        />
+        <label for="address">Address</label>
+        <textarea
+          id="address"
+          name="address"
+          cols="30"
+          rows="10"
+          placeholder="Address"
+          required
+        ></textarea>
+        <label for="phone">Phone</label>
+        <input
+          type="text"
+          id="phone"
+          name="phone"
+          placeholder="no. Telp"
+          required
+        />
+        <label for="pass">Password</label>
+        <input
+          type="password"
+          id="pass"
+          name="pass"
+          placeholder="Your Password"
+          required
+        />
+        <label for="age">Age</label>
+        <input
+          type="number"
+          max="21"
+          min="8"
+          id="age"
+          name="age"
+          placeholder="Age"
+          required
+        />
+        <label for="date">Birth Date</label>
+        <input id="date" type="date" name="date" required min="2005-01-01" max="2023-12-31"/>
+        <label for="radio">Gender</label><br />
+        <input
+          id="radio"
+          type="radio"
+          name="language"
+          value="male"
+          class="check"
+          required
+        />
+        <label for="radio">Male</label><br />
+        <input
+          id="radio"
+          type="radio"
+          name="language"
+          value="Female"
+          class="check"
+          required
+        />
+        <label for="radio">Female</label><br />
+        <label for="checkbox">Documents</label><br />
+        <input
+          id="checkbox"
+          type="checkbox"
+          name="checkbox1"
+          value="Student Card"
+          class="check"
+          required
+        />
+        <label for="checkbox">Student Card</label><br />
+        <input
+          id="checkbox"
+          type="checkbox"
+          name="checkbox1"
+          value="Biodata"
+          class="check"
+          required
+        />
+        <label for="checkbox">Biodata</label><br />
+        <input
+          id="checkbox"
+          type="checkbox"
+          name="checkbox1"
+          value="Contract Form"
+          class="check"
+          required
+        />
+        <label for="checkbox">Contract Form</label><br />
+        <label for="file">Upload File</label> <br />
+        <input id="file" type="file" name="file" required multiple/>
+        <input type="submit" value="Submit" class="submit-btn" />
+      </form>
+    </div>
+  </body>
+</html>

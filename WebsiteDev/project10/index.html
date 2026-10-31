@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #div {
+        overflow: scroll;
+        width: 250px;
+        height: 200px;
+      }
+    </style>
+  </head>
+  <body onkeypress="keydown()">
+    <img
+      src="https://media.giphy.com/media/VTtANK10beDFQRLDTh/giphy.gif"
+      alt="Code"
+      width="100"
+      height="auto"
+      onmouseover="rotateGif(this)"
+    />
+    <div id="div" onscroll="scrolling()">
+      <h3>Bagaimana membedakan HTML, CSS, dan Javascript pada website ?</h3>
+
+      <p>
+        HTML, CSS, dan Javascript bisa di analogikan sebagai tubuh manusia. HTML
+        adalah kerangka tubuh, CSS adalah pakaian atau aksesoris yang digunakan,
+        dan Javascript adalah sel saraf yang membuat manusia bisa bergerak dan
+        berinteraksi
+      </p>
+    </div>
+    <button class="button">Event Handler</button>
+    <button class="button2">Event Listener</button>
+    <script>
+      function rotateGif(element) {
+        element.style.transform = "translate(5px, 5px)";
+        element.style.transform = "rotate(180deg)";
+      }
+      function scrolling() {
+        document.getElementById("div").style.color = "blue";
+      }
+      function keydown() {
+        var content = document.getElementById("div");
+        content.innerHTML = "You pressed a key!";
+        content.style.color = "red";
+      }
+      //   document.addEventListener("keypress", keypress);
+      var btn = document.querySelector(".button");
+
+      btn.onclick = () => {
+        alert("Hello World!");
+      };
+      var btn = document.querySelector(".button2");
+
+      btn.addEventListener("click", function () {
+        alert("Hello World!");
+      });
+
+      btn.addEventListener("click", function () {
+        console.log("Hello Programmer!");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        width: 80%;
+        margin-bottom: 10px;
+        background-color: #63b686;
+      }
+      .aircraft {
+        width: 50px;
+        transition: 3s;
+      }
+      .witch {
+        width: 50px;
+        animation: Witchanimation 3s;
+      }
+      .container:hover .aircraft {
+        width: 60px;
+        margin-left: 200px;
+      }
+      @keyframes Witchanimation {
+        0% {
+          margin-left: 0;
+          margin-top: 0;
+        }
+        25% {
+          margin-left: 100px;
+          margin-top: 0;
+        }
+        50% {
+          margin-left: 100px;
+          margin-top: 80px;
+        }
+        100% {
+          margin-left: 100px;
+          margin-top: 200px;
+        }
+      }
+    </style>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container">
+      <img class="aircraft" src="aircraft.png" alt="Aircraft" />
+    </div>
+    <div class="container">
+      <img class="witch" src="witch.png" alt="w" />
+    </div>
+    <h2
+      data-aos="fade-right"
+      data-aos-once="true"
+      data-aos-duration="2000"
+      data-aos-delay="500"
+      data-aos-easing="ease-in"
+      data-aos-offset="300"
+    >
+      hjasdasd
+    </h2>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="scr.js"></script>
+  </body>
+</html>

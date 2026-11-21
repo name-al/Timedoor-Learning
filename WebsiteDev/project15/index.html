@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      button {
+        margin: 10px;
+        padding: 8px;
+        border-radius: 5px;
+        border: none;
+        background-color: rgb(47, 130, 255);
+        cursor: pointer;
+        color: white;
+      }
+      .modal-container {
+        background-color: rgba(0, 0, 0, 0.404);
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .modal {
+        position: relative;
+        width: 150px;
+        padding: 30px;
+        border-radius: 10px;
+        text-align: center;
+        background-color: white;
+      }
+      .modal h3 {
+        padding: 0;
+        margin: 0;
+      }
+      .modal span {
+        position: absolute;
+        top: 0;
+        right: 10px;
+        cursor: pointer;
+      }
+      .modal-container {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgba(0, 0, 0, 0.411);
+        visibility: hidden;
+        opacity: 0;
+        transition:
+          visibility 1s,
+          opacity 1s;
+      }
+      .show {
+        visibility: visible;
+        opacity: 1;
+      }
+      .modal {
+        width: 600px;
+        height: 400px;
+        position: relative;
+        background-color: white;
+        padding: 35px;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      }
+      .modal h3 {
+        margin: 0;
+        padding: 0;
+        font-size: 30px;
+      }
+      .modal p {
+        margin: 20px 0;
+        padding: 0;
+        font-size: 15px;
+      }
+      .modal img {
+        display: block;
+        margin: 0 auto 0 auto;
+        padding: 0;
+        width: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <form
+      action="https://formsubmit.co/timedooracademy@gmail.com"
+      method="POST"
+    >
+      <input type="text" name="text" />
+      <input type="submit" />
+    </form>
+    <button>Show Modal</button>
+    <!-- <div class="modal-container">
+      <div class="modal">
+        <h3>This is Modal</h3>
+        <span>x</span>
+      </div>
+    </div> -->
+    <div class="modal-container">
+      <div class="modal">
+        <img src="assets/rocket.png" alt="" />
+        <h3>Message Sent</h3>
+        <p>Thank you for submitting !</p>
+      </div>
+    </div>
+    <script>
+      var modal = document.querySelector(".modal-container");
+      var button = document.querySelector("button");
+      var btnClose = document.querySelector("span");
+      if (button) {
+        button.addEventListener("click", function () {
+          modal.style.visibility = "visible";
+        });
+      }
+      if (btnClose) {
+        btnClose.addEventListener("click", function () {
+          modal.style.visibility = "hidden";
+        });
+      }
+      var btnSubmit = document.querySelector(".submit");
+      var modal = document.querySelector(".modal-container");
+
+      if (btnSubmit) {
+        btnSubmit.addEventListener("click", function () {
+          modal.classList.add("show");
+
+          const next = document.querySelector(".next");
+          next.setAttribute(
+            "value",
+            "https://cobee-the-junior-programmer.netlify.app/contact.html",
+          );
+        });
+      }
+    </script>
+  </body>
+</html>

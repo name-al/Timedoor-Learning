@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body style="display: flex; background-color: gray;">
+    <div class="form" style="justify-content: center;">
+      <div class="title">
+      <img src="image-removebg-preview.png" style="width: 100px; margin-top: 25px;" alt="">
+      </div>
+      <h3 class="title">
+        Pendaftaran Member Tim <br>
+        Mobile Legends
+      </h3>
+      <form action="submit.html" target="blank" method="POST" autocomplete="on">
+        <label for="name">Nama Lengkap</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Wajib diisi"
+          required
+          autofocus
+        />
+        <label for="radio">Gender</label><br />
+        <input
+          id="radio"
+          type="radio"
+          name="language"
+          value="male"
+          class="check"
+          required
+        />
+        <label for="radio">Laki - laki</label><br />
+        <label for="age">Usia</label>
+        <input
+          type="number"
+          max="24"
+          min="17"
+          id="age"
+          name="age"
+          required
+        />
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="ex : AsepPeterson@gmail.com"
+          required
+        />
+        <label for="id">ID</label>
+        <input
+          type="number"
+          id="id"
+          name="id"
+          placeholder="ID Mobile Legends"
+          required
+        />
+        <label for="rank">Rank Tertinggi</label>
+        <input
+          type="number"
+          min="100"
+          id="rank"
+          name="rank"
+          placeholder="Min Immortal"
+          required
+        />
+        <label for="checkbox">Role (min 2)</label><br />
+        <input
+          id="checkbox"
+          type="checkbox"
+          min="2"
+          name="checkbox1"
+          value="Jungle"
+          class="check"
+          required
+        />
+        <label for="check box">Jungle</label><br />
+        <input
+          id="checkbox"
+          type="checkbox"
+          name="checkbox1"
+          value="Roam"
+          class="check"
+          required
+        />
+        <label for="checkbox">Roam</label><br />
+        <input
+          id="checkbox"
+          type="checkbox"
+          name="checkbox1"
+          value="Explane"
+          class="check"
+          required
+        />
+        <label for="checkbox">Explane</label><br />
+        <input
+          id="checkbox"
+          type="checkbox"
+          name="checkbox1"
+          value="Midlane"
+          class="check"
+          required
+        />
+        <label for="checkbox">Midlane</label><br />
+        <input
+          id="checkbox"
+          type="checkbox"
+          name="checkbox1"
+          value="Goldlane"
+          class="check"
+          required
+        />
+        <label for="checkbox">Goldlane</label><br /><br>
+        <input type="submit" value="Submit" class="submit-btn" />
+      </form>
+    </div>
+  </body>
+</html>

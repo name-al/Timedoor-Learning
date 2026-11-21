@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../../../fontawesome-free-5.15.4-web/css/" />
+    <style>
+      .contact-container {
+        display: flex;
+        justify-content: flex-start;
+      }
+      .illustration-img {
+        margin: 0px;
+        width: 800px;
+      }
+      .contact {
+        display: inline-block;
+        margin: 10px 30px;
+        text-align: center;
+      }
+      .profile-contact-img {
+        width: 200px;
+      }
+      .form-container {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+      }
+      .input-container {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+      }
+      .icon {
+        margin-right: 6px;
+      }
+      .fa-user,
+      .fa-map-marker-alt,
+      .fa-envelope-open,
+      .fa-comment {
+        font-size: 27px;
+      }
+      .form-label {
+        position: absolute;
+        left: 10px;
+        top: 10px;
+      }
+      .form-input {
+        position: relative;
+        width: 100%;
+        border-bottom: 1px solid grey;
+        outline: none;
+        height: 48px;
+        margin-bottom: 15px;
+        padding: 0;
+      }
+      .input-item {
+        position: absolute;
+        top: 0;
+        left: 0;
+        border-style: none;
+        outline: none;
+        background-color: transparent;
+        padding: 0;
+        margin: 0;
+        font-size: 15px;
+        height: 100%;
+      }
+      .textarea-container {
+        display: flex;
+        justify-content: center;
+      }
+      .form-textarea {
+        position: relative;
+      }
+      .textarea {
+        border-style: none;
+        border-bottom: 1px solid grey;
+        outline: none;
+        margin-top: 10px;
+      }
+      .submit {
+        border-style: none;
+        border-radius: 25px;
+        color: aliceblue;
+        background-color: rgb(38, 70, 83);
+        margin: 5px;
+        cursor: pointer;
+      }
+      .input-item:focus + .form-label {
+        top: -5px;
+        left: -2px;
+        font-size: 10px;
+      }
+      .textarea:focus + .form-label {
+        top: -5px;
+        left: -2px;
+        font-size: 10px;
+      }
+      .input-item:not(:placeholder-shown).input-item:not(:focus) + .form-label {
+        top: -2px;
+        left: -2px;
+        font-size: 10px;
+        color: rgb(138, 130, 130);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="contact-container">
+      <div class="ilustration">
+        <img
+          class="illustration-img"
+          src="undraw_mobile-post_zwbe.svg"
+          alt=""
+          width="800px"
+        />
+      </div>
+      <div class="contact">
+        <img
+          class="profile-contact-img"
+          src="undraw_pic-profile_nr49.svg"
+          alt=""
+        />
+        <h1>Contact Me</h1>
+        <p>Please feel free to contact me</p>
+        <h4>Your Information</h4>
+        <form
+          action="https://formsubmit.co/jenajanardhani@gmail.com"
+          autocomplete="off"
+          method="POST"
+        >
+          <div class="form-container">
+            <div class="input-container">
+              <div class="icon">
+                <i class="fas fa-user"></i>
+              </div>
+              <div class="form-input">
+                <input
+                  class="input-item"
+                  type="text"
+                  name="name"
+                  id="name"
+                  placeholder=""
+                />
+                <label for="name" class="form-label">Name</label>
+              </div>
+            </div>
+
+            <div class="input-container">
+              <div class="icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="form-input">
+                <input
+                  class="input-item"
+                  type="text"
+                  name="city"
+                  id="city"
+                  placeholder=""
+                />
+                <label for="city" class="form-label">City</label>
+              </div>
+            </div>
+
+            <div class="input-container">
+              <div class="icon">
+                <i class="far fa-envelope-open"></i>
+              </div>
+              <div class="form-input">
+                <input
+                  class="input-item"
+                  type="text"
+                  name="email"
+                  id="email"
+                  placeholder=""
+                />
+                <label for="email" class="form-label">Email</label>
+              </div>
+            </div>
+
+            <div class="textarea-container">
+              <div class="icon">
+                <i class="fas fa-comment"></i>
+              </div>
+              <div class="form-textarea">
+                <textarea
+                  class="textarea"
+                  type="text"
+                  name="message"
+                  id="message"
+                  cols="52"
+                  rows="8"
+                  placeholder=""
+                ></textarea>
+                <label for="message" class="form-label">Message</label>
+              </div>
+            </div>
+          </div>
+
+          <input type="submit" value="Submit" class="submit" />
+        </form>
+      </div>
+    </div>
+    <script
+      src="https://kit.fontawesome.com/e00f613ae3.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

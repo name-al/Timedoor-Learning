@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .section-slider {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin-top: 30px;
+      }
+      .image-slider {
+        position: relative;
+        width: 640px;
+        height: 426px;
+      }
+      .slide {
+        width: 100%;
+        position: absolute;
+        opacity: 0;
+        transition: opacity 0.5s ease-in-out;
+        clip-path: circle(0% at 0 50%);
+      }
+      .slide img {
+        width: 100%;
+        border-radius: 15px;
+      }
+      .slide-text {
+        position: absolute;
+        bottom: 50px;
+        left: 30px;
+        background-color: rgba(220, 220, 220, 0.609);
+        padding: 15px;
+        border-radius: 10px;
+      }
+      .slide-text h2 {
+        font-size: 30px;
+        padding: 0;
+        margin: 0;
+      }
+      .slide-text p {
+        font-size: 15px;
+        padding: 0;
+        margin: 0;
+      }
+      .navigation {
+        position: absolute;
+        display: flex;
+        bottom: 30px;
+        left: 50%;
+        transform: translatex(-50%);
+      }
+      .slider-btn {
+        background-color: rgb(151, 151, 151);
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        cursor: pointer;
+        margin: 0 5px;
+      }
+      .active {
+        opacity: 1;
+      }
+      .slide.active {
+        clip-path: circle(150% at 0 50%);
+        transition: 2s;
+        transition-property: clip-path;
+      }
+      .slider-btn.active {
+        background-color: rgb(38, 70, 83);
+      }
+      .wave1 {
+        position: absolute;
+        top: 410px;
+        z-index: 2;
+      }
+      .wave2 {
+        position: absolute;
+        top: 450px;
+        z-index: 3;
+      }
+    </style>
+  </head>
+  <body>
+    <section id="slider" class="section-slider">
+      <div class="image-slider">
+        <div class="slide active">
+          <img src="0016c97a9838ea7310014e03b0aa872d.jpg" alt="" />
+          <div class="slide-text">
+            <h2>malas menanggapi</h2>
+            <p>
+              Instead of playing game all day long, why not create your own ?
+            </p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="2b659507ea82f58b1b01e6f1a8cd9a46.jpg" alt="" />
+          <div class="slide-text">
+            <h2>tes</h2>
+            <p>
+              Instead of playing game all day long, why not create your own ?
+            </p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="b04b070566e0c4d4c984ecdcf8b09961.jpg" alt="" />
+          <div class="slide-text">
+            <h2>tes1</h2>
+            <p>
+              Instead of playing game all day long, why not create your own ?
+            </p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="fdb95ddcba47c9496b4672fb1a683309.jpg" alt="" />
+          <div class="slide-text">
+            <h2>yawdah</h2>
+            <p>
+              Instead of playing game all day long, why not create your own ?
+            </p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="images.jpg" alt="" />
+          <div class="slide-text">
+            <h2>jokowi</h2>
+            <p>
+              Instead of playing game all day long, why not create your own ?
+            </p>
+          </div>
+        </div>
+
+        <div class="navigation">
+          <div class="slider-btn active"></div>
+          <div class="slider-btn"></div>
+          <div class="slider-btn"></div>
+          <div class="slider-btn"></div>
+          <div class="slider-btn"></div>
+        </div>
+      </div>
+    </section>
+
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 1440 320"
+      class="wave1"
+    >
+      <path
+        fill="#233333"
+        fill-opacity="0.5"
+        d="M0,96L240,192L480,128L720,192L960,32L1200,192L1440,256L1440,320L1200,320L960,320L720,320L480,320L240,320L0,320Z"
+      ></path>
+    </svg>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 1440 320"
+      class="wave2"
+    >
+      <path
+        fill="#273036"
+        fill-opacity="1"
+        d="M0,96L240,192L480,128L720,192L960,32L1200,192L1440,256L1440,320L1200,320L960,320L720,320L480,320L240,320L0,320Z"
+      ></path>
+    </svg>
+
+    <script>
+      var slides = document.querySelectorAll(".slide");
+      var buttons = document.querySelectorAll(".slider-btn");
+      let currentSlide = 0;
+
+      var manualNav = function (manual) {
+        slides.forEach(function (slide) {
+          slide.classList.remove("active");
+        });
+
+        buttons.forEach(function (btn) {
+          btn.classList.remove("active");
+        });
+
+        slides[manual].classList.add("active");
+        buttons[manual].classList.add("active");
+      };
+
+      buttons.forEach(function (btn, i) {
+        btn.addEventListener("click", function () {
+          manualNav(i);
+          currentSlide = i;
+        });
+      });
+      var repeat = function (activeClass) {
+        let active = document.getElementsByClassName("active");
+
+        let i = 1;
+        var repeater = function () {
+          setTimeout(function () {
+            [...active].forEach(function (activeslide) {
+              activeSlide.classList.remove("active");
+            });
+
+            slides[i].classList.add("active");
+            buttons[i].classList.add("active");
+            i++;
+
+            if (slides.length == i) {
+              i = 0;
+            }
+            if (i >= slides.length) {
+              return;
+            }
+            repeater();
+          }, 5000);
+        };
+        repeater();
+      };
+      repeat();
+    </script>
+  </body>
+</html>

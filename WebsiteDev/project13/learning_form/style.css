@@ -1,17 +1,24 @@
 .title {
 text-align: center;
+color: white;
 }
 .form {
 padding: 15px;
-background-color: rgb(159, 231, 174);
-box-shadow: 0 0 5px rgb(240, 120, 116);
+background-color: black;
+box-shadow: 0 0 50px #FFC040;
 border-radius: 5px;
 width: 30%;
+padding-left: 50px;
+padding-right: 50px;
+width: 700px;       
+margin: 50px auto; 
+
 }
 label {
 display: inline-block;
 margin-bottom: 5px;
 font-weight: bold;
+color: white;
 }
 
 input, textarea {

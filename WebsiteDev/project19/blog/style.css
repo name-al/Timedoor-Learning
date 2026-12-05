@@ -1,0 +1,160 @@
+main {
+margin-top: 60px;
+}
+
+.header {
+position: fixed;
+top: 0;
+left: 0;
+right: 0;
+/* bottom: 0; */
+height: 60px;
+background-color: rgb(38, 70, 83);
+/* add s-index after adding slider to see the difference*/
+z-index: 100;
+/* box-shadow: @px @px 50px gainsboro; */
+}
+.header-icon {
+width: 40px;
+margin: 8px 15px;
+position: absolute;
+}
+.title {
+text-align: left;
+position: absolute;
+left: 20px;
+padding: 0;
+margin: 14px 30px 0px;
+color: rgb(244, 162, 97);
+}
+nav {
+position: absolute;
+right: 0;
+margin: 14px 30px 0px;
+}
+a {
+color: rgb(244, 162, 97);
+text-decoration: none;
+padding: 10px;
+font-weight: bold;
+}
+
+#jumbotron {
+width: 100%;
+}
+.jumbotron {
+padding: 20px;
+text-align: center;
+background-color: rgb(38, 70, 83);}
+.header-flex {
+display: flex;
+justify-content: space-around;
+padding: 0;
+}
+.jumbotron-title {
+color: rgb(224, 251, 252);
+font-size: 38px;
+padding-bottom: 20px;
+}
+.jumbotron-text {
+color: rgb(224, 251, 252);
+text-align: left;
+padding-bottom: 28px;
+border-bottom: 8px solid rgb(244, 162, 97);
+}
+/* you may add other styles */
+.jumbotron-img {
+height: 300px;
+}
+.mini-text-flex {
+display: flex;
+justify-content: flex-start;
+}
+.mini-text {
+color: rgb(224, 251, 252);
+text-align: left;
+margin-right: 5px;
+}
+.fa-hand-point-up {
+color: aliceblue;
+font-size: 20px;
+}
+.icon-down {
+display: none;
+}
+.fa-hand-point-down {
+color: aliceblue;
+font-size: 20px;
+}
+button {
+background-color: rgb(38, 70, 83);
+border-style: none;}
+button:hover {
+cursor: pointer;
+transform: translateY(5px) ;}
+@media (max-width: 768px) {
+  main {
+    margin-top: 40px;
+  }
+
+  .header {
+    height: 40px;
+  }
+
+  .header-flex {
+    display: block;
+    padding: 3px;
+  }
+
+  .jumbotron-title {
+    font-size: 4vw;
+  }
+
+  .mini-text-flex {
+    justify-content: center;
+    margin: 3px;
+  }
+
+  .jumbotron-text {
+    text-align: center;
+  }
+
+  .mini-text {
+    text-align: center;
+    padding-bottom: 30px;
+    margin: 10px;
+  }
+
+  .jumbotron img {
+    display: none;
+  }
+
+  .page-title h1 {
+    font-size: 4vw;
+  }
+
+  .project-detail {
+    display: block;
+  }
+
+  .project-detail img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 50%;
+    max-height: 50%;
+  }
+
+  .project-description h3 {
+    font-size: 2vw;
+    text-align: center;
+  }
+
+  .project-description p {
+    font-size: 2vw;
+  }
+
+  .rocket-container {
+    display: none;
+  }
+}

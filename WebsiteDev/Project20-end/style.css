@@ -5,3 +5,9 @@
 body{
     user-select: none;
 }
+
+@media (min-width: 640px){
+    .justify-content-endd{
+        justify-content: flex-end;
+    }
+}

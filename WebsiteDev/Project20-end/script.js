@@ -179,7 +179,7 @@ document.querySelectorAll(".kontak").forEach((oi) => {
             pauseBtn.textContent = "Lanjut";
             showOverlay(
               "Pause",
-              "Tekan spasi atau tombol Lanjut untuk Lanjut.",
+              "Tekan spasi atau tombol Lanjut untuk melanjutkan.",
               "Lanjut",
             );
           } else if (state === "paused") {

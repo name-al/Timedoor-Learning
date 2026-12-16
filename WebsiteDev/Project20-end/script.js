@@ -176,7 +176,7 @@ document.querySelectorAll(".kontak").forEach((oi) => {
           if (state === "running") {
             state = "paused";
             clearTimeout(timer);
-            pauseBtn.textContent = "Lanjut";
+            pauseBtn.textContent = "Resume";
             showOverlay(
               "Pause",
               "Tekan spasi atau tombol Lanjut untuk melanjutkan.",

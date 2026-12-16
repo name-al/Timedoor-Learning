@@ -167,7 +167,7 @@ document.querySelectorAll(".kontak").forEach((oi) => {
           reset();
           state = "running";
           overlay.hidden = true;
-          pauseBtn.textContent = "Jeda";
+          pauseBtn.textContent = "Pause";
           schedule();
           draw();
         }
@@ -178,14 +178,14 @@ document.querySelectorAll(".kontak").forEach((oi) => {
             clearTimeout(timer);
             pauseBtn.textContent = "Lanjut";
             showOverlay(
-              "Dijeda",
-              "Tekan spasi atau tombol Lanjut untuk meneruskan.",
+              "Pause",
+              "Tekan spasi atau tombol Lanjut untuk Lanjut.",
               "Lanjut",
             );
           } else if (state === "paused") {
             state = "running";
             overlay.hidden = true;
-            pauseBtn.textContent = "Jeda";
+            pauseBtn.textContent = "Pause";
             schedule();
           }
         }
